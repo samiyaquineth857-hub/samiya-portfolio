@@ -1034,17 +1034,29 @@ a {
   transform: translateY(0);
 }
 
-/* Responsive */
-@media (max-width: 960px) {
+/* Responsive: Tablet (<= 1024px) & Phone (<= 720px, <= 480px) */
+@media (max-width: 1024px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 7.5rem;
+  }
+
   .hero-grid,
   .about-grid,
   .skills-layout,
   .contact-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
 
   .hobbies-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hobbies-grid .hobby-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 520px;
+    margin-inline: auto;
   }
 
   .widget-top { left: 0.5rem; }
@@ -1060,18 +1072,58 @@ a {
     display: grid;
   }
 
+  .btn,
+  .icon-btn,
+  .mobile-link {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+
   .hobbies-grid,
   .personal-skills-grid,
   .form-grid {
     grid-template-columns: 1fr;
   }
 
+  .hobbies-grid .hobby-card:last-child {
+    max-width: none;
+  }
+
+  .hero-visual {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .floating-widget {
+    position: static;
+    width: min(370px, 100%);
+    animation: none;
+  }
+
   .section {
-    padding: 4rem 0;
+    padding: 3.75rem 0;
   }
 
   .hero-section {
-    padding-top: 7.2rem;
+    padding-top: 6.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 1.5rem);
+  }
+
+  .about-editorial,
+  .overview-card,
+  .contact-info-card,
+  .contact-form-panel form {
+    padding: 1.35rem;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
   }
 }
 
