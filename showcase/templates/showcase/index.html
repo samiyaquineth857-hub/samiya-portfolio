@@ -1,0 +1,500 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samiya Adicer Quineth — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Samiya Adicer Quineth, Bachelor of Science in Computer Science student passionate about technology, video editing, design, and creativity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'showcase/css/styles.css' %}">
+</head>
+<body>
+  <!-- Custom macOS-inspired Loading Screen -->
+  <div id="macos-loader" class="macos-loader" aria-hidden="true">
+    <div class="loader-window glass-panel">
+      <div class="window-dots" aria-hidden="true">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+      </div>
+      <div class="loader-body">
+        <p class="loader-title">Samiya.app</p>
+        <div class="loader-bar-track">
+          <div class="loader-bar-fill"></div>
+        </div>
+        <p class="loader-subtitle">Preparing workspace…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-mint"></div>
+    <div class="ambient-orb orb-cream"></div>
+    <div class="ambient-orb orb-brown"></div>
+  </div>
+
+  <!-- Floating macOS Navigation Bar -->
+  <header class="site-header">
+    <nav class="floating-nav glass-panel" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Samiya</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#hobbies" class="nav-link" data-section="hobbies">Hobbies</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer glass-panel" hidden>
+      <a href="#home" class="mobile-link active" data-section="home">Home</a>
+      <a href="#about" class="mobile-link" data-section="about">About</a>
+      <a href="#hobbies" class="mobile-link" data-section="hobbies">Hobbies</a>
+      <a href="#skills" class="mobile-link" data-section="skills">Skills</a>
+      <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill glass-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Bachelor of Science in Computer Science Student</span>
+          </div>
+
+          <h1 class="hero-title">
+            Samiya Adicer <span class="serif-accent">Quineth</span>
+          </h1>
+
+          <div class="hero-intro">
+            <p>Hi! I’m Samiya A. Quineth, a Bachelor of Science in Computer Science student who loves learning, creating, and trying new things.</p>
+            <p>I am passionate about technology and creativity. I enjoy developing my skills in video editing, designing, and exploring new ideas that help me grow as a student and as a person.</p>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#hobbies" class="btn btn-primary">Explore My Portfolio</a>
+            <a href="#contact" class="btn btn-glass">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="macos-window profile-window glass-panel">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">Profile — Samiya.jpg</span>
+              <span class="window-spacer"></span>
+            </div>
+            <div class="profile-frame">
+              <img src="{% static 'showcase/images/profile.jpg' %}" alt="Portrait of Samiya Adicer Quineth" class="profile-img">
+            </div>
+          </div>
+
+          <!-- Floating macOS-inspired Widgets -->
+          <div class="floating-widget widget-top glass-panel" aria-hidden="true">
+            <span class="widget-icon">✨</span>
+            <div>
+              <p class="widget-label">Focus</p>
+              <p class="widget-value">Design &amp; Code</p>
+            </div>
+          </div>
+
+          <div class="floating-widget widget-bottom glass-panel" aria-hidden="true">
+            <span class="widget-icon">🎓</span>
+            <div>
+              <p class="widget-label">Program</p>
+              <p class="widget-value">BS Computer Science</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Personal <span class="serif-accent">Introduction</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-panel about-editorial reveal">
+            <blockquote class="editorial-quote">
+              “I believe that every new experience is an opportunity to learn and become better.”
+            </blockquote>
+            <p class="about-lead">
+              In my free time, I enjoy reading, cooking, and taking photos — hobbies that help me relax, express myself, and see the world in a more creative way.
+            </p>
+            <p class="about-body">
+              As a Computer Science student, I am building my foundation in software and web development while nurturing my creative side through visual storytelling, video editing, and thoughtful interface design. I value curiosity, patience, and continuous personal growth.
+            </p>
+          </article>
+
+          <div class="about-cards">
+            <div class="glass-panel info-card reveal">
+              <span class="card-badge">Education</span>
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p>Developing core problem-solving skills, programming fundamentals, and a growing interest in web development.</p>
+            </div>
+
+            <div class="glass-panel info-card reveal">
+              <span class="card-badge">Creative Passions</span>
+              <h3>Video Editing &amp; Visual Design</h3>
+              <p>Exploring how clean layouts, color harmony, and storytelling come together in digital media.</p>
+            </div>
+
+            <div class="glass-panel info-card reveal">
+              <span class="card-badge">Aspirations</span>
+              <h3>Continuous Growth</h3>
+              <p>Combining technical curiosity with creativity to build meaningful, user-friendly digital experiences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES SECTION -->
+    <section id="hobbies" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Hobbies</span>
+          <h2 class="section-title">My Creative <span class="serif-accent">Side</span></h2>
+        </div>
+
+        <div class="hobbies-grid">
+          <article class="hobby-card glass-panel reveal" data-lightbox-src="{% static 'showcase/images/hobby-reading.jpg' %}" data-lightbox-title="01. Reading Books">
+            <div class="hobby-media">
+              <img src="{% static 'showcase/images/hobby-reading.jpg' %}" alt="Open hardcover book beside a ceramic mug of matcha tea" loading="lazy">
+              <span class="hobby-number">01</span>
+            </div>
+            <div class="hobby-content">
+              <h3>Reading Books</h3>
+              <p>Reading is one of my favorite hobbies. I enjoy reading stories, novels, and inspirational books because they help me learn new words, improve my imagination, and understand different perspectives in life. Reading also helps me relax and spend my free time wisely.</p>
+            </div>
+          </article>
+
+          <article class="hobby-card glass-panel reveal" data-lightbox-src="{% static 'showcase/images/hobby-cooking.jpg' %}" data-lightbox-title="02. Cooking and Baking">
+            <div class="hobby-media">
+              <img src="{% static 'showcase/images/hobby-cooking.jpg' %}" alt="Freshly baked pastries and ceramic mixing bowl on a beige countertop" loading="lazy">
+              <span class="hobby-number">02</span>
+            </div>
+            <div class="hobby-content">
+              <h3>Cooking and Baking</h3>
+              <p>I enjoy cooking and baking during my free time. Trying new recipes allows me to be creative, learn patience, and share delicious food with my family and friends. It is a fun and rewarding way to express love through food.</p>
+            </div>
+          </article>
+
+          <article class="hobby-card glass-panel reveal" data-lightbox-src="{% static 'showcase/images/hobby-photography.jpg' %}" data-lightbox-title="03. Photography">
+            <div class="hobby-media">
+              <img src="{% static 'showcase/images/hobby-photography.jpg' %}" alt="Minimalist silver camera on a wooden desk beside eucalyptus leaves" loading="lazy">
+              <span class="hobby-number">03</span>
+            </div>
+            <div class="hobby-content">
+              <h3>Photography</h3>
+              <p>I love taking photos of nature, food, friends, and beautiful moments. Photography allows me to capture memories, appreciate small details, and express my creativity. Through every photo, I learn to see beauty in ordinary things.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">What I <span class="serif-accent">Can Do</span></h2>
+          <p class="section-subtitle">Developing abilities and creative interests I actively practice as a student.</p>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Technical Skills Window -->
+          <div class="glass-panel macos-window skills-window reveal">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">Technical Skills</span>
+              <span class="window-spacer"></span>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item" data-level="78">
+                <div class="skill-meta"><span>Basic Computer Skills</span><span class="skill-tag">Foundation</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="72">
+                <div class="skill-meta"><span>Video Editing</span><span class="skill-tag">Creative</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="70">
+                <div class="skill-meta"><span>Graphic Design</span><span class="skill-tag">Creative</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="68">
+                <div class="skill-meta"><span>Figma</span><span class="skill-tag">UI Design</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="65">
+                <div class="skill-meta"><span>Adobe Photoshop</span><span class="skill-tag">Visuals</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="70">
+                <div class="skill-meta"><span>HTML</span><span class="skill-tag">Web</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="58">
+                <div class="skill-meta"><span>JavaScript</span><span class="skill-tag">Developing</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="56">
+                <div class="skill-meta"><span>Django</span><span class="skill-tag">Developing</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-item" data-level="85">
+                <div class="skill-meta"><span>Interest in Web Development</span><span class="skill-tag">Passionate</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Personal Skills Window -->
+          <div class="glass-panel macos-window skills-window reveal">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">Personal Skills</span>
+              <span class="window-spacer"></span>
+            </div>
+            <div class="personal-skills-grid">
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">🎨</span>
+                <h3>Creativity</h3>
+                <p>Bringing fresh ideas to design, photography, and storytelling.</p>
+              </div>
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">💬</span>
+                <h3>Communication</h3>
+                <p>Sharing thoughts clearly and listening with empathy.</p>
+              </div>
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">🧩</span>
+                <h3>Problem-Solving</h3>
+                <p>Breaking down challenges step by step with patience.</p>
+              </div>
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">⏳</span>
+                <h3>Time Management</h3>
+                <p>Balancing coursework, creative projects, and personal life.</p>
+              </div>
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">🌿</span>
+                <h3>Adaptability</h3>
+                <p>Staying open and steady when learning new tools.</p>
+              </div>
+              <div class="personal-skill-card">
+                <span class="ps-icon" aria-hidden="true">📖</span>
+                <h3>Willingness to Learn</h3>
+                <p>Treating every experience as a chance to grow.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT OVERVIEW SECTION -->
+    <section id="project-overview" class="section">
+      <div class="container">
+        <div class="glass-panel overview-card reveal">
+          <div class="overview-badge">Project Overview</div>
+          <h2 class="section-title">About This <span class="serif-accent">Portfolio</span></h2>
+          <div class="overview-copy">
+            <p>The Personal Portfolio Website is created to introduce Samiya A. Quineth and showcase her personal information, educational background, hobbies, and skills. This website serves as an online portfolio where visitors can learn more about its owner.</p>
+            <p>It is designed to present information in a simple, organized, and attractive way while also demonstrating basic knowledge of web design and development.</p>
+          </div>
+          <div class="overview-tags">
+            <span class="glass-pill">Python &amp; Django 5.0.4</span>
+            <span class="glass-pill">SQLite</span>
+            <span class="glass-pill">HTML5 &amp; CSS3</span>
+            <span class="glass-pill">Vanilla JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let’s <span class="serif-accent">Connect</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Owner Info Card -->
+          <aside class="glass-panel contact-info-card reveal">
+            <h3>Owner Information</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Name</dt>
+                <dd>Samiya A. Quineth</dd>
+              </div>
+              <div class="info-row">
+                <dt>Course</dt>
+                <dd>Bachelor of Science in Computer Science</dd>
+              </div>
+              <div class="info-row">
+                <dt>Portfolio Type</dt>
+                <dd>Personal Student Portfolio</dd>
+              </div>
+              <div class="info-row">
+                <dt>Design Tools</dt>
+                <dd>Figma and Adobe Photoshop</dd>
+              </div>
+              <div class="info-row">
+                <dt>Development Tools</dt>
+                <dd>Django, JavaScript, and HTML</dd>
+              </div>
+              <div class="info-row">
+                <dt>Contact Number</dt>
+                <dd><a href="tel:09702643786" class="contact-link">0970 264 3786</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:samiyaquineth857@gmail.com" class="contact-link">samiyaquineth857@gmail.com</a></dd>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- Contact Form Panel -->
+          <div class="glass-panel macos-window contact-form-panel reveal">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">New Message</span>
+              <span class="window-spacer"></span>
+            </div>
+
+            <form id="contact-form" method="post" action="{% url 'showcase:home' %}" novalidate>
+              {% csrf_token %}
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="{{ form.name.id_for_label }}">Name</label>
+                  {{ form.name }}
+                  <span class="field-error" data-field="name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="{{ form.email.id_for_label }}">Email</label>
+                  {{ form.email }}
+                  <span class="field-error" data-field="email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="{{ form.subject.id_for_label }}">Subject</label>
+                {{ form.subject }}
+                <span class="field-error" data-field="subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="{{ form.message.id_for_label }}">Message</label>
+                {{ form.message }}
+                <span class="field-error" data-field="message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; {% now "Y" %} Samiya Adicer Quineth. Crafted with Django &amp; macOS Liquid Glass aesthetics.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top glass-panel" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-window glass-panel macos-window">
+      <div class="window-bar">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <span id="lightbox-title" class="window-title">Preview</span>
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      </div>
+      <img id="lightbox-img" src="" alt="" class="lightbox-img">
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true">
+    {% if messages %}
+      {% for message in messages %}
+        <div class="toast glass-panel toast-{{ message.tags|default:'info' }}">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+  </div>
+
+  <script src="{% static 'showcase/js/main.js' %}" defer></script>
+</body>
+</html>

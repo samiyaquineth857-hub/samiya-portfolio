@@ -1,0 +1,26 @@
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# Django & Database
+*.sqlite3
+db.sqlite3
+staticfiles/
+media/
+local_settings.py
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# macOS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
